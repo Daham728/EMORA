@@ -1,6 +1,3 @@
-<div align="center">
-
-<img src="assets/emora-banner.png" alt="EMORA Banner" width="100%"/>
 
 🤖 EMORA
 
@@ -359,12 +356,3 @@ Technology becomes more meaningful when it does more than calculate, automate or
 
 EMORA explores whether technology can also listen, respond and create a stronger feeling of companionship.
 
-<div align="center">
-
-🤖 EMORA
-
-It sees you. It hears you. It cares.
-
-⭐ If you like the project, consider starring the repository.
-
-</div>
